@@ -75,7 +75,7 @@ Khi đọc tới dấu hai chấm sau "Nhân viên", mô hình đã xem hết đ
 
 **CafeBERT** nhỏ hơn nhiều và được huấn luyện sẵn cho tiếng Việt. Thay vì tóm cả đánh giá thành một vector chung, nhóm cho mỗi khía cạnh một cơ chế chú ý riêng. Khi xét ăn uống, mô hình có thể tập trung vào "bữa sáng" còn khi xét vị trí, nó nhìn vào "gần biển".
 
-**CafeBERT-Pro** là bản đọc được câu dài hơn và quen với chữ không dấu hơn. Ngoài nhãn thật, nó còn học thêm từ xác suất mà Gemma và Qwen đưa ra, giống một dạng trưng cất như cách học trò được hai người thầy chỉ thêm.
+**CafeBERT-Pro** là bản đọc được câu dài hơn và quen với chữ không dấu hơn. Ngoài nhãn thật, nó còn học thêm từ xác suất mà Gemma và Qwen đưa ra, giống một dạng chưng cất như cách học trò được hai người thầy chỉ thêm.
 
 Mỗi mô hình được huấn luyện 5 lần trên 5 cách chia dữ liệu, nên tổng cộng có 20 bộ trọng số. Đó là lý do mà con số $55 tiền thuê GPU trên Vast.ai xuất hiện, rất là tốn kém. Lúc dự đoán, nhóm lấy trung bình 5 bộ của từng mô hình.
 
