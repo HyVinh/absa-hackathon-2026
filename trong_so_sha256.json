@@ -1,0 +1,287 @@
+[
+ {
+  "path": "outputs/gemma2_9b_it_chuan_hoa/fold0/absa_meta.json",
+  "size": 429,
+  "sha256": null
+ },
+ {
+  "path": "outputs/gemma2_9b_it_chuan_hoa/fold0/adapter_config.json",
+  "size": 1352,
+  "sha256": null
+ },
+ {
+  "path": "outputs/gemma2_9b_it_chuan_hoa/fold0/adapter_model.safetensors",
+  "size": 216147728,
+  "sha256": "223c3f9a95a8432eb41330e741e41e7e7d044200bdb53ffa2a68369353d0a808"
+ },
+ {
+  "path": "outputs/gemma2_9b_it_chuan_hoa/fold0/head.pt",
+  "size": 334577,
+  "sha256": "33b2445f54afe1fb14f9b7c5934f4fcd282c49fb73c9de12a0e66a30d41e0a20"
+ },
+ {
+  "path": "outputs/gemma2_9b_it_chuan_hoa/fold1/absa_meta.json",
+  "size": 429,
+  "sha256": null
+ },
+ {
+  "path": "outputs/gemma2_9b_it_chuan_hoa/fold1/adapter_config.json",
+  "size": 1352,
+  "sha256": null
+ },
+ {
+  "path": "outputs/gemma2_9b_it_chuan_hoa/fold1/adapter_model.safetensors",
+  "size": 216147728,
+  "sha256": "587a73c3de5b593e01e345d7a1d33630e3c97e26050f01e29b145cc2cce2d860"
+ },
+ {
+  "path": "outputs/gemma2_9b_it_chuan_hoa/fold1/head.pt",
+  "size": 334577,
+  "sha256": "3f8d4f921841d61b1de5be4ce0a18e3c7d0cd5f47116882302b6c546102cfba0"
+ },
+ {
+  "path": "outputs/gemma2_9b_it_chuan_hoa/fold2/absa_meta.json",
+  "size": 429,
+  "sha256": null
+ },
+ {
+  "path": "outputs/gemma2_9b_it_chuan_hoa/fold2/adapter_config.json",
+  "size": 1352,
+  "sha256": null
+ },
+ {
+  "path": "outputs/gemma2_9b_it_chuan_hoa/fold2/adapter_model.safetensors",
+  "size": 216147728,
+  "sha256": "6d3bbe8cff6dc4660cb246f74b8bde30b7f59e2d630d6e633df6ccb062b89dc9"
+ },
+ {
+  "path": "outputs/gemma2_9b_it_chuan_hoa/fold2/head.pt",
+  "size": 334577,
+  "sha256": "4908dbb6f6fb922cd953e9616d2c3d6bf9d0f6f041a5ca8f3d79588753727c33"
+ },
+ {
+  "path": "outputs/gemma2_9b_it_chuan_hoa/fold3/absa_meta.json",
+  "size": 429,
+  "sha256": null
+ },
+ {
+  "path": "outputs/gemma2_9b_it_chuan_hoa/fold3/adapter_config.json",
+  "size": 1352,
+  "sha256": null
+ },
+ {
+  "path": "outputs/gemma2_9b_it_chuan_hoa/fold3/adapter_model.safetensors",
+  "size": 216147728,
+  "sha256": "8b1cca3847e5ce2965c5ab33fcc6536ab61db0ec88e40935419d3cdfdaba4711"
+ },
+ {
+  "path": "outputs/gemma2_9b_it_chuan_hoa/fold3/head.pt",
+  "size": 334577,
+  "sha256": "7b80a9a73f353bf3abfdc27bc40918b07b85e8619d77f36a65a0d7e9dace92da"
+ },
+ {
+  "path": "outputs/gemma2_9b_it_chuan_hoa/fold4/absa_meta.json",
+  "size": 429,
+  "sha256": null
+ },
+ {
+  "path": "outputs/gemma2_9b_it_chuan_hoa/fold4/adapter_config.json",
+  "size": 1352,
+  "sha256": null
+ },
+ {
+  "path": "outputs/gemma2_9b_it_chuan_hoa/fold4/adapter_model.safetensors",
+  "size": 216147728,
+  "sha256": "3a0d82b47dae8605bdd8c9d10465e32ef2e35bb8666e01bc9bfcd2af179bbbb9"
+ },
+ {
+  "path": "outputs/gemma2_9b_it_chuan_hoa/fold4/head.pt",
+  "size": 334577,
+  "sha256": "c015f04cfe683557a055ece3ded40b463bf604f64db192390e9a95fd9fe57538"
+ },
+ {
+  "path": "outputs/gemma2_9b_it_chuan_hoa/oof_logits.npy",
+  "size": 393920,
+  "sha256": "05b7acd6407879336fe549f8b8a3343d5ab65639d3145ba9aa0b01cdef2b06b2"
+ },
+ {
+  "path": "outputs/qwen35_quyuoc_ae73724498cd_lr1_w25/config.json",
+  "size": 4999,
+  "sha256": null
+ },
+ {
+  "path": "outputs/qwen35_quyuoc_ae73724498cd_lr1_w25/fold0/absa_meta.json",
+  "size": 889,
+  "sha256": null
+ },
+ {
+  "path": "outputs/qwen35_quyuoc_ae73724498cd_lr1_w25/fold0/adapter_config.json",
+  "size": 1359,
+  "sha256": null
+ },
+ {
+  "path": "outputs/qwen35_quyuoc_ae73724498cd_lr1_w25/fold0/adapter_model.safetensors",
+  "size": 160484056,
+  "sha256": "6865d3999846c72bd4fd97d49b5f93e0c32b77fc82a13d76f0cc58d3ff3a12dd"
+ },
+ {
+  "path": "outputs/qwen35_quyuoc_ae73724498cd_lr1_w25/fold0/head.pt",
+  "size": 381681,
+  "sha256": "33f882b7a5af2d10ae00a3a5a9077bd57f7d0251e1bcf035ca45296bd14a02e5"
+ },
+ {
+  "path": "outputs/qwen35_quyuoc_ae73724498cd_lr1_w25/fold1/absa_meta.json",
+  "size": 889,
+  "sha256": null
+ },
+ {
+  "path": "outputs/qwen35_quyuoc_ae73724498cd_lr1_w25/fold1/adapter_config.json",
+  "size": 1359,
+  "sha256": null
+ },
+ {
+  "path": "outputs/qwen35_quyuoc_ae73724498cd_lr1_w25/fold1/adapter_model.safetensors",
+  "size": 160484056,
+  "sha256": "ae3ae3529ea3281d861e56da2f0430ca6edbacf3af0d8dd3000b67b720c4938c"
+ },
+ {
+  "path": "outputs/qwen35_quyuoc_ae73724498cd_lr1_w25/fold1/head.pt",
+  "size": 381681,
+  "sha256": "39c55f218ac580076389a39878e8ffeb6a335ebd0311f8bacd9ed4b56f0af008"
+ },
+ {
+  "path": "outputs/qwen35_quyuoc_ae73724498cd_lr1_w25/fold2/absa_meta.json",
+  "size": 889,
+  "sha256": null
+ },
+ {
+  "path": "outputs/qwen35_quyuoc_ae73724498cd_lr1_w25/fold2/adapter_config.json",
+  "size": 1359,
+  "sha256": null
+ },
+ {
+  "path": "outputs/qwen35_quyuoc_ae73724498cd_lr1_w25/fold2/adapter_model.safetensors",
+  "size": 160484056,
+  "sha256": "c680d72c6292a6b0c32f9a4b71434b757c9e760677530115ed630fb4d7e93619"
+ },
+ {
+  "path": "outputs/qwen35_quyuoc_ae73724498cd_lr1_w25/fold2/head.pt",
+  "size": 381681,
+  "sha256": "92a425c3805d10f713b0c332a6000f7ef2e9ccab927e2c5363451d5fd74e62f7"
+ },
+ {
+  "path": "outputs/qwen35_quyuoc_ae73724498cd_lr1_w25/fold3/absa_meta.json",
+  "size": 889,
+  "sha256": null
+ },
+ {
+  "path": "outputs/qwen35_quyuoc_ae73724498cd_lr1_w25/fold3/adapter_config.json",
+  "size": 1359,
+  "sha256": null
+ },
+ {
+  "path": "outputs/qwen35_quyuoc_ae73724498cd_lr1_w25/fold3/adapter_model.safetensors",
+  "size": 160484056,
+  "sha256": "68b6e656889954873c6fa0a0a5b3dd72db0125db9c97f09d0546a94e3190280e"
+ },
+ {
+  "path": "outputs/qwen35_quyuoc_ae73724498cd_lr1_w25/fold3/head.pt",
+  "size": 381681,
+  "sha256": "a2d17a909699015360d99c5e33d53fba1943d76c13f1be91c66caf85f72aa025"
+ },
+ {
+  "path": "outputs/qwen35_quyuoc_ae73724498cd_lr1_w25/fold4/absa_meta.json",
+  "size": 889,
+  "sha256": null
+ },
+ {
+  "path": "outputs/qwen35_quyuoc_ae73724498cd_lr1_w25/fold4/adapter_config.json",
+  "size": 1359,
+  "sha256": null
+ },
+ {
+  "path": "outputs/qwen35_quyuoc_ae73724498cd_lr1_w25/fold4/adapter_model.safetensors",
+  "size": 160484056,
+  "sha256": "b1f2b04f27a0775a1eb3e7f9ebfd375a29d1677e4af445e17b8af05671f80f68"
+ },
+ {
+  "path": "outputs/qwen35_quyuoc_ae73724498cd_lr1_w25/fold4/head.pt",
+  "size": 381681,
+  "sha256": "85e2f30d285704b327fcef4bce204102eb6574d55c9e1b579e591bc3897ce8fe"
+ },
+ {
+  "path": "outputs/qwen35_quyuoc_ae73724498cd_lr1_w25/oof_logits.npy",
+  "size": 393920,
+  "sha256": "ca81c177aac0fc4101e15622ba778946d94f5f10b4efbbbc92fbbe868b3c5985"
+ },
+ {
+  "path": "outputs/cafe_quyuoc_ae73724498cd_lr1_w25/config.json",
+  "size": 1767,
+  "sha256": null
+ },
+ {
+  "path": "outputs/cafe_quyuoc_ae73724498cd_lr1_w25/model_fold0.pt",
+  "size": 1122262371,
+  "sha256": "8c115cf19d0ab8f71cd2df56bc74b590df514e4d1378b6271b7a507000d316b9"
+ },
+ {
+  "path": "outputs/cafe_quyuoc_ae73724498cd_lr1_w25/model_fold1.pt",
+  "size": 1122262371,
+  "sha256": "34f943c76d7b25f407cfb5245e8f7602be49b3723117e92f04c525d0a53399e0"
+ },
+ {
+  "path": "outputs/cafe_quyuoc_ae73724498cd_lr1_w25/model_fold2.pt",
+  "size": 1122262371,
+  "sha256": "d7cac040a74ee2ee8ab2808144b19198f1d0751b141420c7bee576102312eb82"
+ },
+ {
+  "path": "outputs/cafe_quyuoc_ae73724498cd_lr1_w25/model_fold3.pt",
+  "size": 1122262371,
+  "sha256": "39b7f2577c14049b48f409faac2b7df59765dc0e35d86360882bc2104ad2626f"
+ },
+ {
+  "path": "outputs/cafe_quyuoc_ae73724498cd_lr1_w25/model_fold4.pt",
+  "size": 1122262371,
+  "sha256": "8da6b4c0fa093f6452af1620ca1b35b8812141270c79ad7658b54775d112e46c"
+ },
+ {
+  "path": "outputs/cafe_quyuoc_ae73724498cd_lr1_w25/oof_logits.npy",
+  "size": 393920,
+  "sha256": "b1d3223a346d3e06fd38d927fa52d6f675a94bc5a9e92d29a930d8139971cb39"
+ },
+ {
+  "path": "outputs/cafe_pro_v4_chuan_hoa/config.json",
+  "size": 1645,
+  "sha256": null
+ },
+ {
+  "path": "outputs/cafe_pro_v4_chuan_hoa/model_fold0.pt",
+  "size": 1122262951,
+  "sha256": "58f9ce676a9a55c5497127cc4295ecb63b5d194f71a2ee8b523b1fffc658cbeb"
+ },
+ {
+  "path": "outputs/cafe_pro_v4_chuan_hoa/model_fold1.pt",
+  "size": 1122262951,
+  "sha256": "c66f95673d7f459de26c80ed24fe9c3d168f5bda80abeeff892afe80f7e9b3fc"
+ },
+ {
+  "path": "outputs/cafe_pro_v4_chuan_hoa/model_fold2.pt",
+  "size": 1122262951,
+  "sha256": "a192bf379b29a973c4cf481814e035991a927f34e9d32cddd90dbc41a7481101"
+ },
+ {
+  "path": "outputs/cafe_pro_v4_chuan_hoa/model_fold3.pt",
+  "size": 1122262951,
+  "sha256": "f540677307f93af5a4b6700fab7810554819a15b38a00813894e7c8dfd858db2"
+ },
+ {
+  "path": "outputs/cafe_pro_v4_chuan_hoa/model_fold4.pt",
+  "size": 1122262951,
+  "sha256": "39fdb56a7c5831aaef5151e23f7336ece7243541c04826fbe102a16ab4750670"
+ },
+ {
+  "path": "outputs/cafe_pro_v4_chuan_hoa/oof_logits.npy",
+  "size": 393920,
+  "sha256": "016409f32bff08b29f1202d69ebbae02fa8f5de3fd06a9804f3c0975538cc22b"
+ }
+]

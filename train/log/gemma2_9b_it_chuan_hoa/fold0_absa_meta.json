@@ -1,0 +1,19 @@
+{
+ "model_id": "google/gemma-2-9b-it",
+ "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+ "max_len": 768,
+ "prefix": "Đánh giá khách sạn:\n",
+ "intro": "\n\nĐánh giá theo từng khía cạnh:",
+ "aspect_names": [
+  "Nhân viên",
+  "Sạch sẽ",
+  "Vị trí",
+  "Phòng",
+  "Giá trị so với giá",
+  "Ăn uống",
+  "Tiện nghi khách sạn"
+ ],
+ "gemma2_v3": true,
+ "f1_loss_w": 0.0,
+ "rare_power": 0.15
+}

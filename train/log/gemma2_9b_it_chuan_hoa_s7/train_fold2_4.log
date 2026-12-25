@@ -1,0 +1,89 @@
+DUNG TAP TRAIN: train_chuan_hoa.csv
+Gemma2 Encoder: {'prefix_len': 8, 'suffix_len': 48, 'max_review': 712, 'token_tai_vi_tri': [':', ':', ':', ':', ':', ':', ':']}
+[fold 0] đã có OOF sẵn, bỏ qua
+[fold 1] đã có OOF sẵn, bỏ qua
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+
+/workspace/s7/venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3195: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+[fold 2] bước 50/1083 | loss=0.1004 | 1.5p
+[fold 2] bước 100/1083 | loss=0.0479 | 2.9p
+[fold 2] bước 150/1083 | loss=0.0362 | 4.2p
+[fold 2] bước 200/1083 | loss=0.0330 | 5.6p
+[fold 2] bước 250/1083 | loss=0.0247 | 7.0p
+[fold 2] bước 300/1083 | loss=0.0244 | 8.4p
+[fold 2] bước 350/1083 | loss=0.0293 | 9.7p
+[fold 2] bước 400/1083 | loss=0.0239 | 11.1p
+[fold 2] bước 450/1083 | loss=0.0229 | 12.5p
+[fold 2] bước 500/1083 | loss=0.0220 | 13.8p
+[fold 2] bước 550/1083 | loss=0.0204 | 15.2p
+[fold 2] bước 600/1083 | loss=0.0206 | 16.6p
+[fold 2] bước 650/1083 | loss=0.0162 | 17.9p
+[fold 2] bước 700/1083 | loss=0.0127 | 19.3p
+[fold 2] bước 750/1083 | loss=0.0134 | 20.6p
+[fold 2] bước 800/1083 | loss=0.0127 | 22.0p
+[fold 2] bước 850/1083 | loss=0.0160 | 23.4p
+[fold 2] bước 900/1083 | loss=0.0131 | 24.8p
+[fold 2] bước 950/1083 | loss=0.0121 | 26.1p
+[fold 2] bước 1000/1083 | loss=0.0151 | 27.6p
+[fold 2] bước 1050/1083 | loss=0.0135 | 29.0p
+[fold 2] bước 1083/1083 | loss=0.0088 | 29.9p
+[fold 2] đã áp SWA trung bình 3 mốc
+/workspace/s7/venv/lib/python3.12/site-packages/peft/utils/save_and_load.py:364: UserWarning: Could not find a config file in google/gemma-2-9b-it - will assume that the vocabulary was not modified.
+  warnings.warn(
+
+[fold 2] XONG fp32 OOF | F1_chuan_hoa=0.95488 | F1_goc=0.93295 | tổng 31.1p
+
+[fold 3] bước 50/1082 | loss=0.0940 | 1.4p
+[fold 3] bước 100/1082 | loss=0.0507 | 2.8p
+[fold 3] bước 150/1082 | loss=0.0395 | 4.1p
+[fold 3] bước 200/1082 | loss=0.0341 | 5.5p
+[fold 3] bước 250/1082 | loss=0.0284 | 6.9p
+[fold 3] bước 300/1082 | loss=0.0214 | 8.2p
+[fold 3] bước 350/1082 | loss=0.0238 | 9.5p
+[fold 3] bước 400/1082 | loss=0.0207 | 10.9p
+[fold 3] bước 450/1082 | loss=0.0219 | 12.3p
+[fold 3] bước 500/1082 | loss=0.0194 | 13.7p
+[fold 3] bước 550/1082 | loss=0.0184 | 15.0p
+[fold 3] bước 600/1082 | loss=0.0190 | 16.4p
+[fold 3] bước 650/1082 | loss=0.0158 | 17.8p
+[fold 3] bước 700/1082 | loss=0.0143 | 19.2p
+[fold 3] bước 750/1082 | loss=0.0128 | 20.5p
+[fold 3] bước 800/1082 | loss=0.0148 | 21.9p
+[fold 3] bước 850/1082 | loss=0.0105 | 23.2p
+[fold 3] bước 900/1082 | loss=0.0109 | 24.6p
+[fold 3] bước 950/1082 | loss=0.0141 | 26.0p
+[fold 3] bước 1000/1082 | loss=0.0114 | 27.5p
+[fold 3] bước 1050/1082 | loss=0.0100 | 28.9p
+[fold 3] bước 1082/1082 | loss=0.0075 | 29.8p
+[fold 3] đã áp SWA trung bình 3 mốc
+
+[fold 3] XONG fp32 OOF | F1_chuan_hoa=0.96158 | F1_goc=0.94024 | tổng 31.0p
+
+[fold 4] bước 50/1082 | loss=0.1020 | 1.5p
+[fold 4] bước 100/1082 | loss=0.0450 | 2.8p
+[fold 4] bước 150/1082 | loss=0.0412 | 4.2p
+[fold 4] bước 200/1082 | loss=0.0303 | 5.6p
+[fold 4] bước 250/1082 | loss=0.0312 | 6.9p
+[fold 4] bước 300/1082 | loss=0.0273 | 8.2p
+[fold 4] bước 350/1082 | loss=0.0246 | 9.6p
+[fold 4] bước 400/1082 | loss=0.0241 | 10.9p
+[fold 4] bước 450/1082 | loss=0.0236 | 12.2p
+[fold 4] bước 500/1082 | loss=0.0181 | 13.5p
+[fold 4] bước 550/1082 | loss=0.0195 | 14.8p
+[fold 4] bước 600/1082 | loss=0.0210 | 16.1p
+[fold 4] bước 650/1082 | loss=0.0150 | 17.4p
+[fold 4] bước 700/1082 | loss=0.0174 | 18.7p
+[fold 4] bước 750/1082 | loss=0.0122 | 20.2p
+[fold 4] bước 800/1082 | loss=0.0123 | 21.7p
+[fold 4] bước 850/1082 | loss=0.0123 | 23.2p
+[fold 4] bước 900/1082 | loss=0.0143 | 24.8p
+[fold 4] bước 950/1082 | loss=0.0133 | 26.4p
+[fold 4] bước 1000/1082 | loss=0.0145 | 27.8p
+[fold 4] bước 1050/1082 | loss=0.0129 | 29.1p
+[fold 4] bước 1082/1082 | loss=0.0067 | 30.0p
+[fold 4] đã áp SWA trung bình 3 mốc
+
+[fold 4] XONG fp32 OOF | F1_chuan_hoa=0.96496 | F1_goc=0.93890 | tổng 31.2p
+HOAN_TAT_5_FOLD_GEMMA2 gemma2_9b_it_chuan_hoa_s7 | OOF_chuan_hoa=0.95683 | OOF_goc=0.93308
+XONG_TRAIN

@@ -1,0 +1,12 @@
+train.csv
+test_blind.csv
+du_lieu_them.csv
+HF_TOKEN.txt
+*.pkl
+*.pt
+*.safetensors
+*.zip
+train/runs/
+__pycache__/
+.DS_Store
+.ipynb_checkpoints/

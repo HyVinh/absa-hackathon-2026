@@ -1,0 +1,60 @@
+DUNG TAP TRAIN: train_chuan_hoa.csv
+Gemma2 Encoder: {'prefix_len': 8, 'suffix_len': 48, 'max_review': 712, 'token_tai_vi_tri': [':', ':', ':', ':', ':', ':', ':']}
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+
+/workspace/s7/venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3195: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+[fold 0] bước 50/1081 | loss=0.1096 | 2.7p
+[fold 0] bước 100/1081 | loss=0.0439 | 5.1p
+[fold 0] bước 150/1081 | loss=0.0367 | 7.6p
+[fold 0] bước 200/1081 | loss=0.0339 | 10.1p
+[fold 0] bước 250/1081 | loss=0.0274 | 12.6p
+[fold 0] bước 300/1081 | loss=0.0275 | 15.0p
+[fold 0] bước 350/1081 | loss=0.0203 | 17.5p
+[fold 0] bước 400/1081 | loss=0.0225 | 20.0p
+[fold 0] bước 450/1081 | loss=0.0162 | 22.4p
+[fold 0] bước 500/1081 | loss=0.0194 | 24.9p
+[fold 0] bước 550/1081 | loss=0.0203 | 27.3p
+[fold 0] bước 600/1081 | loss=0.0196 | 29.8p
+[fold 0] bước 650/1081 | loss=0.0186 | 32.3p
+[fold 0] bước 700/1081 | loss=0.0128 | 34.7p
+[fold 0] bước 750/1081 | loss=0.0163 | 37.1p
+[fold 0] bước 800/1081 | loss=0.0153 | 39.6p
+[fold 0] bước 850/1081 | loss=0.0136 | 42.0p
+[fold 0] bước 900/1081 | loss=0.0157 | 44.4p
+[fold 0] bước 950/1081 | loss=0.0133 | 46.9p
+[fold 0] bước 1000/1081 | loss=0.0106 | 49.3p
+[fold 0] bước 1050/1081 | loss=0.0127 | 51.8p
+[fold 0] bước 1081/1081 | loss=0.0067 | 53.4p
+[fold 0] đã áp SWA trung bình 3 mốc
+/workspace/s7/venv/lib/python3.12/site-packages/peft/utils/save_and_load.py:364: UserWarning: Could not find a config file in google/gemma-2-9b-it - will assume that the vocabulary was not modified.
+  warnings.warn(
+
+[fold 0] XONG fp32 OOF | F1_chuan_hoa=0.96178 | F1_goc=0.93521 | tổng 54.8p
+
+[fold 1] bước 50/1082 | loss=0.0988 | 2.6p
+[fold 1] bước 100/1082 | loss=0.0410 | 5.0p
+[fold 1] bước 150/1082 | loss=0.0384 | 7.5p
+[fold 1] bước 200/1082 | loss=0.0298 | 9.9p
+[fold 1] bước 250/1082 | loss=0.0302 | 12.4p
+[fold 1] bước 300/1082 | loss=0.0303 | 14.8p
+[fold 1] bước 350/1082 | loss=0.0241 | 17.2p
+[fold 1] bước 400/1082 | loss=0.0251 | 19.7p
+[fold 1] bước 450/1082 | loss=0.0202 | 22.1p
+[fold 1] bước 500/1082 | loss=0.0167 | 24.6p
+[fold 1] bước 550/1082 | loss=0.0226 | 27.1p
+[fold 1] bước 600/1082 | loss=0.0197 | 29.5p
+[fold 1] bước 650/1082 | loss=0.0175 | 32.0p
+[fold 1] bước 700/1082 | loss=0.0127 | 34.6p
+[fold 1] bước 750/1082 | loss=0.0162 | 37.1p
+[fold 1] bước 800/1082 | loss=0.0138 | 39.5p
+[fold 1] bước 850/1082 | loss=0.0150 | 42.0p
+[fold 1] bước 900/1082 | loss=0.0143 | 44.5p
+[fold 1] bước 950/1082 | loss=0.0138 | 47.0p
+[fold 1] bước 1000/1082 | loss=0.0151 | 49.5p
+[fold 1] bước 1050/1082 | loss=0.0123 | 52.0p
+[fold 1] bước 1082/1082 | loss=0.0094 | 53.6p
+[fold 1] đã áp SWA trung bình 3 mốc
+
+[fold 1] XONG fp32 OOF | F1_chuan_hoa=0.96016 | F1_goc=0.93729 | tổng 55.1p
+XONG_S7

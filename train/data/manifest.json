@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "sha256": {
+    "train.csv": "665b581d11c5cb59eb5b3e6e730660fdd28567c64392f2e288e375dd082bd95e",
+    "folds.csv": "9610626b3d69ecb630e3fbf6ba507e940b16cfd4835e89dc89ca1d11074383f5",
+    "du_lieu_them.csv": "08cbd794556a6854c2460d1f1c523ee6f769de1b44d9885a74b5bbd6a2560c82",
+    "audit_ids.csv": "60954a2c20520c26eb211afa2e254532b6ffe8e169f227396a4efe172c365bf7"
+  },
+  "du_lieu_them_md5": "89786f7fc51e2ae1f2983c3220e47db4",
+  "rows": {
+    "train": 4688,
+    "patch": 1155,
+    "extra": 11298,
+    "audit": 300
+  }
+}

@@ -1,0 +1,78 @@
+[va_nhan] đã áp 1155 dòng vá → 1155 ô đổi trên 590 review | md5 14d9551493221f1862bc09f01ca93f94
+KHÔNG có test_blind.csv: chỉ train + OOF, bỏ qua dự đoán test
+Dữ liệu thêm: 10790 dòng (chỉ dùng trong phần train, lọc theo src_fold)
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (794 > 512). Running this sequence through the model will result in indexing errors
+Tiền xử lý 2s | token trung vị 36, p99 245, > 256: 0.00% (head+tail)
+[0] dùng 8813/10790 câu dữ liệu thêm
+
+/workspace/absa-qwen35/ABSA_quy_uoc_Vast/.venv/lib/python3.12/site-packages/torch/autograd/graph.py:1072: UserWarning: Memory Efficient attention defaults to a non-deterministic algorithm. To explicitly enable determinism call torch.use_deterministic_algorithms(True, warn_only=False). (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/transformers/cuda/attention_backward.cu:910.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[0] epoch 1/6 | 85s | ~0.010 USD | ABSA-F1 fold (theo dõi) 0.9223
+[0] epoch 2/6 | 274s | ~0.033 USD | ABSA-F1 fold (theo dõi) 0.9437
+[0] epoch 3/6 | 465s | ~0.056 USD | ABSA-F1 fold (theo dõi) 0.9481
+[0] epoch 4/6 | 655s | ~0.079 USD | ABSA-F1 fold (theo dõi) 0.9511
+[0] epoch 5/6 | 713s | ~0.086 USD | ABSA-F1 fold (theo dõi) 0.9522
+[0] epoch 6/6 | 771s | ~0.093 USD | ABSA-F1 fold (theo dõi) 0.9531
+==> [0] model cuối (EMA, fp32): 0.9529
+[1] dùng 8805/10790 câu dữ liệu thêm
+
+[1] epoch 1/6 | 85s | ~0.010 USD | ABSA-F1 fold (theo dõi) 0.9190
+[1] epoch 2/6 | 276s | ~0.033 USD | ABSA-F1 fold (theo dõi) 0.9361
+[1] epoch 3/6 | 467s | ~0.056 USD | ABSA-F1 fold (theo dõi) 0.9417
+[1] epoch 4/6 | 658s | ~0.079 USD | ABSA-F1 fold (theo dõi) 0.9456
+[1] epoch 5/6 | 716s | ~0.086 USD | ABSA-F1 fold (theo dõi) 0.9463
+[1] epoch 6/6 | 774s | ~0.093 USD | ABSA-F1 fold (theo dõi) 0.9460
+==> [1] model cuối (EMA, fp32): 0.9460
+[va_nhan] đã áp 1155 dòng vá → 1155 ô đổi trên 590 review | md5 14d9551493221f1862bc09f01ca93f94
+KHÔNG có test_blind.csv: chỉ train + OOF, bỏ qua dự đoán test
+Dữ liệu thêm: 10790 dòng (chỉ dùng trong phần train, lọc theo src_fold)
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (794 > 512). Running this sequence through the model will result in indexing errors
+Tiền xử lý 2s | token trung vị 36, p99 245, > 256: 0.00% (head+tail)
+[0] đã có, bỏ qua
+No files have been modified since last commit. Skipping to prevent empty commit.
+[1] đã có, bỏ qua
+[2] dùng 8827/10790 câu dữ liệu thêm
+
+/workspace/absa-qwen35/ABSA_quy_uoc_Vast/.venv/lib/python3.12/site-packages/torch/autograd/graph.py:1072: UserWarning: Memory Efficient attention defaults to a non-deterministic algorithm. To explicitly enable determinism call torch.use_deterministic_algorithms(True, warn_only=False). (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/transformers/cuda/attention_backward.cu:910.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2] epoch 1/6 | 85s | ~0.010 USD | ABSA-F1 fold (theo dõi) 0.9006
+[2] epoch 2/6 | 276s | ~0.033 USD | ABSA-F1 fold (theo dõi) 0.9240
+[2] epoch 3/6 | 467s | ~0.056 USD | ABSA-F1 fold (theo dõi) 0.9361
+[2] epoch 4/6 | 657s | ~0.079 USD | ABSA-F1 fold (theo dõi) 0.9376
+[2] epoch 5/6 | 715s | ~0.086 USD | ABSA-F1 fold (theo dõi) 0.9375
+[2] epoch 6/6 | 773s | ~0.093 USD | ABSA-F1 fold (theo dõi) 0.9363
+==> [2] model cuối (EMA, fp32): 0.9364
+[3] dùng 8751/10790 câu dữ liệu thêm
+
+[3] epoch 1/6 | 83s | ~0.010 USD | ABSA-F1 fold (theo dõi) 0.9153
+[3] epoch 2/6 | 272s | ~0.033 USD | ABSA-F1 fold (theo dõi) 0.9389
+[3] epoch 3/6 | 461s | ~0.055 USD | ABSA-F1 fold (theo dõi) 0.9464
+[3] epoch 4/6 | 649s | ~0.078 USD | ABSA-F1 fold (theo dõi) 0.9466
+[3] epoch 5/6 | 707s | ~0.085 USD | ABSA-F1 fold (theo dõi) 0.9472
+[3] epoch 6/6 | 764s | ~0.092 USD | ABSA-F1 fold (theo dõi) 0.9472
+==> [3] model cuối (EMA, fp32): 0.9471
+[4] dùng 8828/10790 câu dữ liệu thêm
+
+[4] epoch 1/6 | 85s | ~0.010 USD | ABSA-F1 fold (theo dõi) 0.9178
+[4] epoch 2/6 | 276s | ~0.033 USD | ABSA-F1 fold (theo dõi) 0.9426
+[4] epoch 3/6 | 467s | ~0.056 USD | ABSA-F1 fold (theo dõi) 0.9503
+[4] epoch 4/6 | 658s | ~0.079 USD | ABSA-F1 fold (theo dõi) 0.9519
+[4] epoch 5/6 | 716s | ~0.086 USD | ABSA-F1 fold (theo dõi) 0.9519
+[4] epoch 6/6 | 774s | ~0.093 USD | ABSA-F1 fold (theo dõi) 0.9520
+==> [4] model cuối (EMA, fp32): 0.9524
+
+cafe_quyuoc_ae73724498cd_lr1_w25 | ABSA-F1 OOF 5-fold: 0.9427
+  nhan_vien_khen    F1 0.986  P 0.987  R 0.985  ngưỡng 0.64
+  nhan_vien_che     F1 0.916  P 0.912  R 0.919  ngưỡng 0.43
+  sach_se_khen      F1 0.995  P 0.994  R 0.996  ngưỡng 0.58
+  sach_se_che       F1 0.934  P 0.941  R 0.928  ngưỡng 0.67
+  vi_tri_khen       F1 0.973  P 0.982  R 0.964  ngưỡng 0.70
+  vi_tri_che        F1 0.889  P 0.913  R 0.866  ngưỡng 0.48
+  phong_khen        F1 0.964  P 0.957  R 0.970  ngưỡng 0.24
+  phong_che         F1 0.947  P 0.941  R 0.953  ngưỡng 0.34
+  gia_tri_khen      F1 0.970  P 0.967  R 0.972  ngưỡng 0.64
+  gia_tri_che       F1 0.924  P 0.895  R 0.955  ngưỡng 0.40
+  an_uong_khen      F1 0.966  P 0.971  R 0.962  ngưỡng 0.61
+  an_uong_che       F1 0.955  P 0.974  R 0.937  ngưỡng 0.66
+  tien_nghi_khen    F1 0.903  P 0.892  R 0.913  ngưỡng 0.47
+  tien_nghi_che     F1 0.878  P 0.891  R 0.865  ngưỡng 0.50
