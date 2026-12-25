@@ -1,4 +1,4 @@
-# Đọc cảm xúc trong đánh giá khách sạn tiếng Việt
+# Aspect-Based Sentiment Analysis cho dữ liệu khách sạn - ABSA Hackathon 2026
 
 Team mình là KPW2.11 và đã rất may mắn đạt được **Top 1 ABSA Hackathon 2026 với ABSA-F1 0,9604**. Đây là những thứ tụi mình làm.
 
